@@ -1,0 +1,14 @@
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\bin\Debug\net8.0\SistemaLibroVisitas.exe
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\bin\Debug\net8.0\SistemaLibroVisitas.deps.json
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\bin\Debug\net8.0\SistemaLibroVisitas.runtimeconfig.json
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\bin\Debug\net8.0\SistemaLibroVisitas.dll
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\bin\Debug\net8.0\SistemaLibroVisitas.pdb
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.AssemblyInfoInputs.cache
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.AssemblyInfo.cs
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.csproj.CoreCompileInputs.cache
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.dll
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\refint\SistemaLibroVisitas.dll
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.pdb
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\SistemaLibroVisitas.genruntimeconfig.cache
+C:\Desktop\UNI2026\SistemaLibroVisitas\SistemaLibroVisitas\obj\Debug\net8.0\ref\SistemaLibroVisitas.dll
